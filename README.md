@@ -34,9 +34,7 @@
 
 <img width="792" height="768" alt="Screenshot 2026-12-02 101721" src="https://github.com/user-attachments/assets/3686ea88-28c4-47e0-9c07-f906f96810d0" />
 
-
 ### Output:
-
 <img width="855" height="567" alt="Screenshot 2026-12-02 101800" src="https://github.com/user-attachments/assets/4886579e-a4d1-4e63-a10e-d9a317eb7238" />
 
 ### Name: SUBIKSHA M.N
